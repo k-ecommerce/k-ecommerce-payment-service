@@ -1,6 +1,6 @@
 # k-ecommerce-payment-service
 
-Demo ödeme karar servisi. **Java 21 + Spring Boot 3.4.5** ile geliştirilmiştir; ödeme kararlarını ve event loglarını **PostgreSQL (`payment_db`)** üzerinde tutar, **Kafka** üzerinden `order.created` tüketip `payment.approved` / `payment.rejected` yayınlar.
+Demo ödeme karar servisi. **Java 25 + Spring Boot 3.5.16** ile geliştirilmiştir; ödeme kararlarını ve event loglarını **PostgreSQL (`payment_db`)** üzerinde tutar, **Kafka** üzerinden `order.created` tüketip `payment.approved` / `payment.rejected` yayınlar.
 
 Gerçek bir ödeme sağlayıcısına bağlanmaz. Karar, ortam değişkeniyle belirlenen demo moduna göre verilir.
 
@@ -130,7 +130,7 @@ docker compose exec postgres psql -U postgres -d payment_db \
 
 ## Derleme ve test
 
-Gereksinimler: JDK 21 (veya Docker). Maven Wrapper dahildir.
+Gereksinimler: JDK 25 (veya Docker). Maven Wrapper dahildir.
 
 ```bash
 # 4 birim testi (PaymentProcessorTest: approve, reject, duplicate, invalid payload)
